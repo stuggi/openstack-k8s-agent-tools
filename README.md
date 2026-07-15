@@ -122,6 +122,7 @@ or type `$` and select the corresponding `openstack-k8s-agent-tools` skill.
 | `/backport-review` | — | Compare downstream backport change requests against upstream Gerrit patches |
 | `/jira` | — | Jira integration — ticket inspection, hierarchy validation, outcome posting |
 | `/generate-containerfile` | — | Generate Containerfiles for OpenStack service images from tcib/kolla/rdo analysis |
+| `/go-bump` | `go-bump` | Bump Go version, operator-sdk, golangci-lint, and Go-version-dependent deps across all repos |
 
 Skills with an agent load an `AGENT.md` file that contains the full domain knowledge and methodology. Skills without an agent are self-contained in their `SKILL.md`.
 
